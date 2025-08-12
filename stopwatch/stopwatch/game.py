@@ -24,10 +24,13 @@ elif player == 1 and computer == 2:
 elif player == 1 and computer == 3:
     print("you win!")
 elif player == 2 and computer == 1:
-    
-    
-    
-    
+    print("you win!")
+elif player == 2 and computer == 3:
+    print("python wins!")
+elif player == 3 and computer == 1:
+    print("python wins!")
+elif player == 3 and computer == 2:
+    print("you win!")
     
     
     
