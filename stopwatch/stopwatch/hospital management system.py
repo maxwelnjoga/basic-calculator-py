@@ -85,4 +85,8 @@ if __name__ == "__main__":
     
     # Access patient data (simulate)
     print("\n[ Access Patient Record ]")
-    access_patient_record("dr_strange", "ICU-101")
+    access_patient_record("dr_strange", "ICU-101") # should succeed
+    access_patient_record("dr_house", "ER_205")  # should fail due to wrong password
+    access_patient_record("dr_grey", "ICU-101")   # should succeed after login
+    import sys
+    

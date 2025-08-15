@@ -31,6 +31,18 @@ elif player == 3 and computer == 1:
     print("python wins!")
 elif player == 3 and computer == 2:
     print("you win!")
+    exit()
+else:
+    print("something went wrong, please try again.")
+    print("you chose: " + str(player) + ".")
+    print("python chose: " + str(computer) + ".")
+    sys.exit("you must enter 1 , 2 or 3.")
+    print("goodbye!")
+    print("")
+    sys.exit()
+    print("goodbye!")
+    print("")
+    
     
     
     
